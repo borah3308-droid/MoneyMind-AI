@@ -1,0 +1,38 @@
+MoneyMind AI
+#Upload your financial data. Get intelligent insights instead of spreadsheets.
+
+
+# Frontend
+    React 19
+    TypeScript
+    Vite
+    Tailwind CSS v4
+    shadcn/ui
+    React Router
+    TanStack Query
+    React Hook Form
+    Zod
+    Axios
+    Recharts
+
+
+# Backend
+    Node.js
+    Express
+    TypeScript
+    MongoDB
+    Mongoose
+    JWT
+    Passport Google OAuth
+    bcrypt
+    Multer
+    AWS SDK
+
+
+#Development
+    ESLint
+    Prettier
+    Husky
+    Docker
+    Docker Compose
+    GitHub Actions
